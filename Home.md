@@ -1,0 +1,1 @@
+This wiki is about learning how to create custom stats for your items.
