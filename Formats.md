@@ -1,5 +1,5 @@
 This section explains the core properties of a weapon.
-These properties determine how the weapon behaves. (attack speed, damage, knockback strength, etc.)
+These properties determine how the weapon behaves.
 
 # Properties
 > _Note_: Omitted or undefined properties will use their own fallback value.
