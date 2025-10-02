@@ -1,1 +1,1 @@
-This wiki is about learning how to create custom stats for your items.
+This wiki is about learning how to make compatibility patches for your add-on.
