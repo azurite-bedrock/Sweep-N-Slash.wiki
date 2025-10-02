@@ -30,16 +30,20 @@ These properties determine how the weapon behaves.
 
 ## `regularKnockback?: number`
 * Horizontal knockback distance (in blocks) without knockback enchantment or sprint knockback.
+* Fallbacks to `1.552` if undefined.
 
 ## `enchantedKnockback?: number`
 * Horizontal knockback distance (in blocks) when knockback enchantment is present or sprint knockback is applied.
+* Fallbacks to `2.586` if undefined.
 
 ## `regularVerticalKnockback?: number`
 * Vertical knockback distance (in blocks) without enchantments.
+* Fallbacks to `0.7955` ig undefined.
 > _Note_: Vertical knockbacks can be inconsistent.
 
 ## `enchantedVerticalKnockback?: number`
 * Vertical knockback distance (in blocks) when knockback enchantment is present or sprint knockback is applied.
+* Fallbacks to `1` if undefined.
 > _Note_: Vertical knockbacks can be inconsistent.
 
 ## `skipLore?: boolean`
