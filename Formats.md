@@ -38,7 +38,7 @@ These properties determine how the weapon behaves.
 
 ## `regularVerticalKnockback?: number`
 * Vertical knockback distance (in blocks) without enchantments.
-* Fallbacks to `0.7955` ig undefined.
+* Fallbacks to `0.7955` if undefined.
 > _Note_: Vertical knockbacks can be inconsistent.
 
 ## `enchantedVerticalKnockback?: number`
