@@ -4,7 +4,7 @@ Host can access to various information from the add-on, such as file import stat
 > _Note_: This article assumes that you have Content Logs enabled, with type set to `Info`.
 
 ## General
-The add-on does not show ignorable errors to avoid cluttering content logs. With Debug mode enabled, host can see possible error logs from the add-on for debugging.
+The add-on does not show ignorable errors to avoid cluttering content logs by default. With Debug mode enabled, host can see possible error logs from the add-on for debugging.
 Host can also see the result of attacks by hitting a mob.
 
 ## File Imports
