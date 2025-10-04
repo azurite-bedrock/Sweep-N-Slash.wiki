@@ -1,7 +1,7 @@
 Players with operator permission and `sweepnslash.config` tag will get an access to 'Advanced Operator Toggles,' which allows you to enable Debug mode.
 Host can access to various information from the add-on, such as file import status, attack results from Debug mode.
 
-> _Note_: This article assumes that you have Content Logs enabled, with type set to `Info`.
+> _Note_: This article assumes that you have Content Logs enabled, with GUI Log Level set to `Info`.
 
 ## General
 The add-on does not show ignorable errors to avoid cluttering content logs by default. With Debug mode enabled, host can see possible error logs from the add-on for debugging.
