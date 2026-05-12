@@ -1,1 +1,1 @@
-- [IPC Example Behavior Pack](https://github.com/AnotherSeawhite/sweepnslash/blob/main/IPC_example_pack.zip)
+- [IPC Example Behavior Pack](https://github.com/azurite-bedrock/Sweep-N-Slash-External-Pack-Example)
